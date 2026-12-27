@@ -8,11 +8,12 @@ It includes a FastAPI commerce backend, a remote MCP server and a Next.js web ap
 
 | | Link |
 |---|---|
-| Demo video (43 s) | [docs/demo.mp4](docs/demo.mp4) |
+| Demo video | **[▶ Watch on Google Drive](https://drive.google.com/file/d/1koFxdXvC_VaKE5imbLa_QqhZ3O2OgEQ1/view?usp=sharing)** |
+| Demo video (copy in this repository, 43 s) | [docs/demo.mp4](docs/demo.mp4) |
 | Live web app | Not deployed yet |
 | Live API | Not deployed yet |
 
-The video and screenshots were recorded before the dish photos were added.
+The screenshots and the repository video were recorded before the dish photos were added.
 
 ### Screenshots
 
