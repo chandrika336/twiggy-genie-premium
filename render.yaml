@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: twiggy-genie-api
+    runtime: python
+    plan: free          # use "starter" for no spin-down
+    region: singapore   # pick the same region as your Neon project
+    buildCommand: pip install -e .
+    startCommand: uvicorn twiggy.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DATABASE_URL
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      - key: GENIE_MODEL
+        value: claude-haiku-5-5
+      - key: ENFORCE_OPEN_HOURS
+        value: "true"
+      - key: ENABLE_TEST_HOOKS
+        value: "false"
+      - key: TOKEN_TTL_DAYS
+        value: "45"
+      - key: SIM_INTERVAL_SECONDS
+        value: "20"
