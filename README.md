@@ -15,21 +15,6 @@ It includes a FastAPI commerce backend, a remote MCP server and a Next.js web ap
 
 The screenshots and the repository video were recorded before the dish photos were added.
 
-### Screenshots
-
-| Login | Order preview |
-|---|---|
-| ![Login](docs/screenshots/01-login.png) | ![Preview](docs/screenshots/02-preview.png) |
-
-| Order tracking | Allergy handling |
-|---|---|
-| ![Tracking](docs/screenshots/03-order-tracking.png) | ![Allergies](docs/screenshots/04-allergies.png) |
-
-| Jain food | Past orders |
-|---|---|
-| ![Jain](docs/screenshots/05-jain.png) | ![Orders](docs/screenshots/06-orders.png) |
-
-<img src="docs/screenshots/07-mobile.png" alt="Mobile view" width="320">
 
 ## Features
 
