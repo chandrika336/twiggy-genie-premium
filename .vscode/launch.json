@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "API + MCP", "type": "debugpy", "request": "launch", "module": "uvicorn",
+      "args": ["twiggy.main:app", "--port", "8000"], "cwd": "${workspaceFolder}" }
+  ]
+}
